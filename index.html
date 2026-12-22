@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="theme-color" content="#f7f3ea">
+<title>فيديو مجموعة أبي بكر الصديق: نسخ المراجعة</title>
+<link rel="icon" href="a/logo.png">
+<style>
+@font-face { font-family: Plex; src: url(a/IBMPlexSansArabic-Regular.ttf); font-weight: 400; font-display: swap; }
+@font-face { font-family: Plex; src: url(a/IBMPlexSansArabic-SemiBold.ttf); font-weight: 600; font-display: swap; }
+@font-face { font-family: Plex; src: url(a/IBMPlexSansArabic-Bold.ttf); font-weight: 700; font-display: swap; }
+:root { --paper: #f7f3ea; --card: #fffdf8; --ink: #12384f; --soft: #4a6b7e; --line: #e3dac6; --blue: #0b6fa8; --gold: #c96a00; --faint: #8b8a80; }
+* { box-sizing: border-box; margin: 0; }
+body { background: var(--paper); color: var(--ink); font: 400 17px/1.75 Plex, system-ui, sans-serif; }
+.wrap { width: min(1080px, 100% - 32px); margin-inline: auto; }
+header { display: flex; align-items: center; gap: 18px; padding: 26px 0 20px; }
+header img { width: 84px; height: auto; }
+h1 { font-size: clamp(22px, 4.6vw, 32px); line-height: 1.35; font-weight: 700; }
+header p { color: var(--soft); }
+.tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+button, a.dl, summary { font: inherit; color: inherit; cursor: pointer; }
+.tabs button { min-height: 64px; padding: 8px 6px; border: 1px solid var(--line); border-radius: 14px; background: transparent; font-weight: 600; line-height: 1.4; color: var(--soft); }
+.tabs button[aria-selected=true] { background: var(--ink); border-color: var(--ink); color: #fff; }
+.main { display: grid; grid-template-columns: minmax(0, 380px) 1fr; gap: 36px; padding: 24px 0 12px; align-items: start; }
+.player { position: relative; aspect-ratio: 9 / 16; width: 100%; max-height: 82vh; margin-inline: auto; border-radius: 22px; overflow: hidden; background: #0a141e; }
+video { width: 100%; height: 100%; display: block; object-fit: contain; }
+.opt { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 16px; }
+.opt > span { width: 74px; color: var(--soft); font-size: 15px; }
+.opt button { min-height: 44px; padding: 4px 18px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); }
+.opt button[aria-pressed=true] { border-color: var(--blue); background: var(--blue); color: #fff; font-weight: 600; }
+h2 { font-size: 24px; line-height: 1.45; font-weight: 700; }
+#about { color: var(--soft); margin-top: 4px; max-width: 56ch; }
+#meta { margin-top: 12px; font-weight: 600; }
+[hidden] { display: none !important; } #tip { margin-top: 20px; padding: 12px 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); max-width: 56ch; }
+.dls { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+a.dl { min-height: 52px; display: inline-flex; flex-direction: column; justify-content: center; padding: 6px 22px; border-radius: 14px; border: 1px solid var(--ink); text-decoration: none; line-height: 1.35; font-weight: 600; }
+a.dl small { font-weight: 400; opacity: .8; }
+a.dl.p { background: var(--ink); color: #fff; }
+h3 { font-size: 18px; font-weight: 700; margin: 26px 0 6px; }
+ul { padding-inline-start: 20px; } li { margin: 3px 0; } li::marker { color: var(--gold); }
+section.log { border-top: 1px solid var(--line); margin-top: 26px; padding: 22px 0 8px; }
+details { border-bottom: 1px solid var(--line); } summary { min-height: 48px; display: flex; align-items: center; gap: 12px; list-style: none; font-weight: 600; } summary::-webkit-details-marker { display: none; }
+summary small { font-weight: 400; font-size: 13px; color: var(--faint); } summary::after { content: "+"; margin-inline-start: auto; color: var(--faint); font-size: 22px; } details[open] summary::after { content: "−"; } details ul { padding-bottom: 14px; }
+footer { color: var(--faint); font-size: 13px; padding: 22px 0 40px; }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+@media (max-width: 760px) { .main { grid-template-columns: 1fr; gap: 20px; padding-top: 16px; } .player { max-height: 74vh; width: auto; } .tabs button { font-size: 15px; } a.dl { flex: 1; align-items: center; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><img src="a/logo.png" alt="شعار أكاديمية قيم" width="420" height="325"><div><h1>فيديو مجموعة أبي بكر الصديق</h1><p>برنامج جيل القيم. ثلاثة أنواع للمراجعة والاختيار</p></div></header>
+  <div class="tabs" role="tablist" aria-label="نوع الفيديو"></div>
+  <main class="main">
+    <div class="player"><video id="v" controls playsinline preload="metadata"></video></div>
+    <div>
+      <h2 id="name"></h2><p id="about"></p>
+      <div class="opt" id="nar"><span>الصوت</span></div>
+      <div class="opt" id="ver"><span>النسخة</span></div>
+      <p id="meta"></p>
+      <div class="dls"><a class="dl p" id="d1" download>تحميل للجوال<small></small></a><a class="dl" id="d2" download>تحميل أعلى جودة<small></small></a></div>
+      <p id="tip" hidden>فتحتَ الصفحة كملف، والمتصفح لا يسمح بالتحميل هكذا. للتحميل شغّل «افتح الواجهة» من المجلد نفسه.</p>
+      <h3 id="ch"></h3><ul id="chl"></ul>
+    </div>
+  </main>
+  <section class="log"><h2>مراحل العمل</h2><div id="log"></div></section>
+  <footer id="foot"></footer>
+</div>
+<script src="data.js"></script>
+<script>
+const $ = (i) => document.getElementById(i), ar = (n) => String(n).replace(/\d/g, (d) => "٠١٢٣٤٥٦٧٨٩"[d]).replace(".", "٫");
+const st = { t: 1, n: 0, v: DATA.play[0] }, q = new URLSearchParams(location.hash.slice(1)); if (+q.get("t") in DATA.types) st.t = +q.get("t"); if (q.get("n") === "1") st.n = 1; if (DATA.play.includes(+q.get("v"))) st.v = +q.get("v");
+const btn = (host, label, on, attr) => { const b = document.createElement("button"); b.type = "button"; b.textContent = label; b.onclick = on; host.append(b); return (x) => b.setAttribute(attr, x); };
+const T = Object.keys(DATA.types).map(Number).map((k) => { const s = btn(document.querySelector(".tabs"), DATA.types[k].name, () => { st.t = k; show(); }, "aria-selected"); document.querySelector(".tabs").lastChild.setAttribute("role", "tab"); return [k, s]; });
+const N = [[0, "بلا راوٍ"], [1, "براوٍ"]].map(([k, l]) => [k, btn($("nar"), l, () => { st.n = k; show(); }, "aria-pressed")]);
+const V = DATA.play.map((k, i) => [k, btn($("ver"), DATA.versions[k].name + (i ? "" : " (الأحدث)"), () => { st.v = k; show(); }, "aria-pressed")]);
+function show() {
+  T.forEach(([k, s]) => s(k === st.t)); N.forEach(([k, s]) => s(k === st.n)); V.forEach(([k, s]) => s(k === st.v));
+  const id = `${st.v}-${st.t}${st.n ? "n" : ""}`, f = DATA.files[id], ty = DATA.types[st.t], src = `v/${id}.mp4`, v = $("v");
+  $("name").textContent = ty.name; $("about").textContent = ty.about; $("meta").textContent = `المدة ${f.d}`;
+  if (v.getAttribute("src") !== src) { v.pause(); v.poster = `a/${id}.jpg`; v.src = src; }
+  const nm = `${ty.name}${st.n ? " - براوٍ" : ""} - ${DATA.versions[st.v].name}`; $("d1").href = DATA.dl ? DATA.dl + `${id}.mp4` : `${src}?dl=${encodeURIComponent(nm + ".mp4")}`; $("d1").download = `${nm}.mp4`; $("d1").lastChild.textContent = `${ar(f.s)} ميغابايت`; $("d2").href = DATA.hq + `${id}-hq.mp4` + (DATA.dl ? "" : `?dl=${encodeURIComponent(nm + " - أعلى جودة.mp4")}`); $("d2").download = `${nm} - أعلى جودة.mp4`; $("d2").lastChild.textContent = `${ar(f.h)} ميغابايت`;
+  $("ch").textContent = `ما تغيّر في ${DATA.versions[st.v].name}`; $("chl").replaceChildren(...DATA.versions[st.v].log.map((x) => Object.assign(document.createElement("li"), { textContent: x })));
+  history.replaceState(null, "", `#t=${st.t}&n=${st.n}&v=${st.v}`);
+}
+Object.keys(DATA.versions).map(Number).sort((a, b) => b - a).forEach((k) => { const d = document.createElement("details"), s = document.createElement("summary"), u = document.createElement("ul"); s.textContent = DATA.versions[k].name; s.append(Object.assign(document.createElement("small"), { textContent: DATA.versions[k].t })); u.append(...DATA.versions[k].log.map((x) => Object.assign(document.createElement("li"), { textContent: x }))); d.append(s, u); $("log").append(d); });
+$("foot").textContent = DATA.foot; show();
+if (location.protocol === "file:") { document.querySelector(".dls").hidden = true; $("tip").hidden = false; }
+</script>
+</body>
+</html>
