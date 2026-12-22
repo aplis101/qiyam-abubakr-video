@@ -43,7 +43,8 @@ ul { padding-inline-start: 20px; } li { margin: 3px 0; } li::marker { color: var
 section.log { border-top: 1px solid var(--line); margin-top: 26px; padding: 22px 0 8px; }
 details { border-bottom: 1px solid var(--line); } summary { min-height: 48px; display: flex; align-items: center; gap: 12px; list-style: none; font-weight: 600; } summary::-webkit-details-marker { display: none; }
 summary small { font-weight: 400; font-size: 13px; color: var(--faint); } summary::after { content: "+"; margin-inline-start: auto; color: var(--faint); font-size: 22px; } details[open] summary::after { content: "−"; } details ul { padding-bottom: 14px; }
-footer { color: var(--faint); font-size: 13px; padding: 22px 0 40px; }
+footer { color: #77766c; font-size: 13px; padding: 22px 0 40px; } footer a { color: inherit; } .src { overflow-wrap: anywhere; text-align: right; line-height: 1.6; }
+.work { border: 0; margin-top: 8px; } .work summary { display: inline-flex; min-height: 44px; font-weight: 400; } .work summary::after { content: none; } .work[open] summary::after { content: none; }
 :focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
 @media (max-width: 760px) { .main { grid-template-columns: 1fr; gap: 20px; padding-top: 16px; } .player { max-height: 74vh; width: auto; } .tabs button { font-size: 15px; } a.dl { flex: 1; align-items: center; } }
 </style>
@@ -65,7 +66,11 @@ footer { color: var(--faint); font-size: 13px; padding: 22px 0 40px; }
     </div>
   </main>
   <section class="log"><h2>مراحل العمل</h2><div id="log"></div></section>
-  <footer id="foot"></footer>
+  <footer>
+    <p>الخلفية الصوتية في النوعين الثاني والثالث:</p>
+    <p class="src" dir="ltr">Music provided by Islamic Audio Library (@IslamicAudioLibrary-Free)<br>Track: <a href="https://islamic-audio-library.findo-fyi.workers.dev/shared/14" target="_blank" rel="noopener noreferrer">islamic-audio-library.findo-fyi.workers.dev/shared/14</a></p>
+    <details class="work"><summary>عن العمل</summary><p id="foot"></p></details>
+  </footer>
 </div>
 <script src="data.js"></script>
 <script>
