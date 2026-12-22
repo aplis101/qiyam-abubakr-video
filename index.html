@@ -44,7 +44,10 @@ section.log { border-top: 1px solid var(--line); margin-top: 26px; padding: 22px
 details { border-bottom: 1px solid var(--line); } summary { min-height: 48px; display: flex; align-items: center; gap: 12px; list-style: none; font-weight: 600; } summary::-webkit-details-marker { display: none; }
 summary small { font-weight: 400; font-size: 13px; color: var(--faint); } summary::after { content: "+"; margin-inline-start: auto; color: var(--faint); font-size: 22px; } details[open] summary::after { content: "−"; } details ul { padding-bottom: 14px; }
 footer { color: #77766c; font-size: 13px; padding: 22px 0 40px; } footer a { color: inherit; } .src { overflow-wrap: anywhere; text-align: right; line-height: 1.6; }
-.work { border: 0; margin-top: 8px; } .work summary { display: inline-flex; min-height: 44px; font-weight: 400; } .work summary::after { content: none; } .work[open] summary::after { content: none; }
+.work { border: 0; margin-top: 8px; } .work { margin-top: 16px; } .work summary { display: inline-flex; min-height: 44px; gap: 10px; padding: 4px 18px; border: 1px solid #cfc5ae; border-radius: 999px; background: var(--card); color: var(--soft); font-size: 14px; font-weight: 600; }
+.work summary:hover { border-color: var(--blue); color: var(--blue); } .work summary:active { background: var(--line); }
+.work summary::after, .work[open] summary::after { content: ""; width: 7px; height: 7px; margin: -4px 0 0; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg); } .work[open] summary::after { margin-top: 4px; transform: rotate(225deg); }
+.work p { margin-top: 10px; }
 :focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
 @media (max-width: 760px) { .main { grid-template-columns: 1fr; gap: 20px; padding-top: 16px; } .player { max-height: 74vh; width: auto; } .tabs button { font-size: 15px; } a.dl { flex: 1; align-items: center; } }
 </style>
